@@ -1,0 +1,13 @@
+# 缓存文件
+cache/
+
+# 数据集
+dataset/
+
+# MATLAB临时文件
+*.asv
+*.m~
+
+# 结果文件（可选，如果不想推送结果可以取消注释）
+# res_biclr/
+# res_biclr_refined/
